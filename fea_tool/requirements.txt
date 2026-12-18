@@ -1,0 +1,13 @@
+# FEA 应力分析工具依赖（Python 3.10~3.13，Windows）
+# 主工具必需：
+PySide6>=6.6
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+gmsh>=4.11
+meshio>=5.3
+Pillow>=10.0
+
+# 可选：仅"CATIA 原生对标"功能需要（本机需已安装 CATIA V5）
+# 不装不影响主工具其它功能。若要用 CATIA 对标，取消下一行注释：
+# pywin32>=306
